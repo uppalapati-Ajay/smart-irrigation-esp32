@@ -10,7 +10,7 @@ Run the whole system in about five minutes — no hardware needed.
 5. Turn the potentiometer knob (soil moisture). Below **30 %** the LED (pump) turns ON; it turns OFF above **45 %**.
 
 ## 2. Open the dashboard
-- Hosted: `https://YOUR-USERNAME.github.io/smart-irrigation-esp32/dashboard/irrigation_dashboard_v3.html`
+- Hosted: `https://uppalapati-ajay.github.io/smart-irrigation-esp32/dashboard/irrigation_dashboard_v3.html`
 - Or open the file locally in any browser (needs internet for Chart.js and mqtt.js from a CDN).
 - No device running? Add `?demo=1` to the URL — the built-in demo mode simulates data.
 

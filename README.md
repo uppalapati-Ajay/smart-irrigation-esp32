@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://YOUR-USERNAME.github.io/smart-irrigation-esp32/dashboard/irrigation_dashboard_v3.html?demo=1"><img alt="Live demo" src="https://img.shields.io/badge/▶_live_demo-dashboard-4ade80?style=for-the-badge&labelColor=0b2a22"></a>
-  <a href="https://YOUR-USERNAME.github.io/smart-irrigation-esp32/"><img alt="Project page" src="https://img.shields.io/badge/project_page-animated-38bdf8?style=for-the-badge&labelColor=0b2a22"></a>
+  <a href="https://uppalapati-ajay.github.io/smart-irrigation-esp32/dashboard/irrigation_dashboard_v3.html?demo=1"><img alt="Live demo" src="https://img.shields.io/badge/▶_live_demo-dashboard-4ade80?style=for-the-badge&labelColor=0b2a22"></a>
+  <a href="https://uppalapati-ajay.github.io/smart-irrigation-esp32/"><img alt="Project page" src="https://img.shields.io/badge/project_page-animated-38bdf8?style=for-the-badge&labelColor=0b2a22"></a>
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-fbbf24?style=for-the-badge&labelColor=0b2a22"></a>
 </p>
 
@@ -21,7 +21,7 @@
 > An ESP32 reads soil moisture, temperature and humidity, decides when to water using hysteresis control, publishes everything over MQTT, and a live browser dashboard lets you watch — and switch the pump from anywhere.
 
 Built and tested entirely in the [Wokwi](https://wokwi.com) simulator — **no hardware needed to try it.**
-By **Ajay Chowdary Uppalapati**, B.Sc. Horticulture.
+By **Ajay Chowdary Uppalapati**, B.Tech, Electronics and Communication Engineering.
 
 <p align="center">
   <img src="docs/assets/demo.gif" alt="Project walkthrough" width="720">
@@ -81,7 +81,7 @@ smart-irrigation-esp32/
 ## 🚀 Quick start
 
 1. **Simulate** — follow the [setup guide](docs/setup-guide.md): paste the firmware into a new Wokwi ESP32 project and press ▶.
-2. **Watch** — open the [dashboard](https://YOUR-USERNAME.github.io/smart-irrigation-esp32/dashboard/irrigation_dashboard_v3.html) (add `?demo=1` to try it without a device).
+2. **Watch** — open the [dashboard](https://uppalapati-ajay.github.io/smart-irrigation-esp32/dashboard/irrigation_dashboard_v3.html) (add `?demo=1` to try it without a device).
 3. **Control** — switch to manual and run the pump from the dashboard, or from a terminal:
 
 ```bash
